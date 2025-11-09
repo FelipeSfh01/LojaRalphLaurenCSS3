@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    text-align: center;
+}
+
+h1 {
+    color: black;
+}
+
+h2 {
+    color: rgb(88, 88, 88);
+}
+
+h3 {
+    color: rgb(143, 143, 143);
+}
+
+a {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 5px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(68, 68, 68);
+    border-radius: 8px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: rgb(183, 183, 183);
+    color: rgb(69, 69, 69);
+}
+
+.produto {
+    border: 1px solid rgb(194, 194, 194);
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(136, 136, 136, 0.5);
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.produto img {
+    height: 140px;
+    width: 140px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.produto a {
+    transition: transform 0.3s ease;
+}
+
+.produto a:hover {
+    transform: scale(1.1);
+}
+
+.produto img:hover {
+    transform: scale(1.1);
+}
+
+hr {
+    border: 1px solid rgb(194, 194, 194);
+    box-shadow: 5px 5px 10px rgba(126, 125, 125, 0.5);
+}
+
+.formulario {
+    text-align: center;
+    font-size: small;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+.categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.categoria img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.categoria img:hover {
+    transform: scale(1.05);
+}
+
+.categoria a {
+    margin-top: 10px;
+    font-weight: bold;
+    color: rgb(68, 68, 68);
+    background-color: white;
+    border-radius: 8px;
+    padding: 8px 16px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.categoria a:hover {
+    background-color: rgb(183, 183, 183);
+    color: rgb(69, 69, 69);
+}

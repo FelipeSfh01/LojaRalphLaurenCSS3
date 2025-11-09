@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Formulário CSS</title>
+</head>
+<body>
+    <div id="container">
+        <form action="teste.php" method="get">
+            <h1> Ralph Lauren © </h1> 
+            <hr>     
+            <div class="grupo">
+                <label for="nome">Nome</label>
+                <input type="text" placeholder="Digite Seu Nome" name="nome">
+            </div>
+
+            <div class="grupo">
+                <label for="pais">País</label>
+                <select name="pais">
+                    <option value="US">Estados Unidos</option>
+                    <option value="BR">Brasil</option>
+                    <option value="CA">Canadá</option>
+                    <option value="AU">Austrália</option>
+                    <option value="PO">Portugal</option>
+                    <option value="UK">Reino Unido</option>
+                    <option value="ES">Espanha</option>
+                    <option value="IT">Itália</option>
+                    <option value="FR">França</option>
+                    <option value="ME">Mexico</option>
+                    <option value="SE">Suécia</option>
+                    <option value="GER">Alemanhã</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label for="estado">Estado</label>
+                <input type="text" placeholder="Digite seu Estado" name="nome">
+
+                <label for="Cidade">Cidade</label>
+                <input type="text" placeholder="Digite Sua Cidade" name="nome">
+
+                <label for="Cidade">Bairro</label>
+                <input type="text" placeholder="Digite Seu Bairro" name="nome">
+
+                <label for="CEP">CEP</label>
+                <input type="text" placeholder="Digite Seu CEP, EX: 55602-430" name="nome">
+
+                <label for="Número">Número Da Casa</label>
+                <input type="text" placeholder="Digite o Número da Casa" name="nome">
+
+            </div>
+
+            <div class="grupo">
+                <input type="submit" value="Enviar" class="btn">
+                <input type="reset" value="Limpar" class="btn">
+            </div>
+
+            <div class= "links">
+                <a href="index.html">Cadastrar Depois</a>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>
